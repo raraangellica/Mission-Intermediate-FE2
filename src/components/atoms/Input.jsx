@@ -10,9 +10,6 @@ const Input = ({
   onChange,
   isPassword = false,
   isConfirmPassword = false,
-  showToggle = false,
-  isVisible,
-  onToggle,
 }) => {
   const id = useId();
 

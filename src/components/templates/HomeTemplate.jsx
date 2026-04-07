@@ -7,7 +7,7 @@ import ContinueSection, {
   Section4,
 } from "../molecules/Sections";
 import Footer from "../molecules/Footer";
-import { Home1, Section5 } from "../organisms/Management.jsx";
+import { Section5 } from "../organisms/Management.jsx";
 
 const HomeTemplate = () => {
   return (
@@ -16,28 +16,14 @@ const HomeTemplate = () => {
         <Navbar />
         <ProfileMenu />
       </header>
-      <section>
-        <HeroSection />
-      </section>
 
-      <section>
-        <ContinueSection />
-      </section>
-      <section>
-        <Section2 />
-      </section>
-      <section>
-        <Section3 />
-      </section>
-      <section>
-        <Section4 />
-      </section>
-      {/* <section>
-        <Home1 />
-      </section> */}
-      <section>
-        <Section5 />
-      </section>
+      <HeroSection />
+
+      <ContinueSection />
+      <Section2 />
+      <Section3 />
+      <Section4 />
+      <Section5 />
       <Footer />
     </div>
   );

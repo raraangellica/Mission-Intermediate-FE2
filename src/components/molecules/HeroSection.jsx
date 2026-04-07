@@ -46,7 +46,7 @@ const HeroSection = () => {
   }, [isMuted]);
 
   return (
-    <div className="relative flex flex-col items-center  ">
+    <section className="relative flex flex-col items-center  ">
       <video
         className="min-w-90 min-h-56 w-screen max-w-full min-w-full object-cover max-w-[1440px] max-h-[587px]"
         ref={videoRef}
@@ -85,7 +85,7 @@ const HeroSection = () => {
           </button>
         </div>
       </div>
-    </div>
+    </section>
   );
 };
 

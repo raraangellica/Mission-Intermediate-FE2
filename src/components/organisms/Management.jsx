@@ -119,7 +119,6 @@ export const Section5 = () => {
   const [movies, setMovies] = useState([]);
 
   useEffect(() => {
-    // Ambil data dari key yang SAMA dengan yang ada di file Management
     const saved = localStorage.getItem("newMovie");
     if (saved) {
       setMovies(JSON.parse(saved));

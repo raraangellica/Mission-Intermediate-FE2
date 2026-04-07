@@ -12,11 +12,12 @@ export const Navbar = () => {
         alt="Logo Chill"
         className="hidden md:block w-26 h-5"
       />
-      <nav className="flex  gap-3 font-medium text-[10px] line-height-[140%] tracking-[0.2px] md:text-lg md:gap-20">
-        {NavbarLink.map((i) => (
+      <nav className="flex gap-3 font-medium text-[10px] line-height-[140%] tracking-[0.2px] md:text-lg md:gap-20">
+        {NavbarLink.map((i, index) => (
           <NavLink
+            key={index}
             to="/home"
-            className="text-sm font-medium hover:text-[rgba(50,84,255,1)]"
+            className="font-medium hover:text-[rgba(50,84,255,1)]"
           >
             {i.name}
           </NavLink>
